@@ -1,0 +1,1 @@
+Ivan Fedorov - Git branching laboratory. Base project structure.
